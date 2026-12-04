@@ -1,0 +1,11 @@
+{
+  "name": "viasocket",
+  "version": "1.0.0",
+  "description": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities.",
+  "mcpServers": {
+    "viasocket": {
+      "httpUrl": "https://connect.viasocket.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
