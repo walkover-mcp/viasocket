@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "viasocket",
+  "displayName": "viaSocket",
+  "version": "1.0.0",
+  "description": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities.",
+  "author": "Walkover",
+  "icon": "assets/viasocket-logo.png",
+  "category": "Code",
+  "exampleQueries": [],
+  "apps": [],
+  "mcpServers": [
+    "viasocket.mcp.json"
+  ],
+  "skills": []
+}
