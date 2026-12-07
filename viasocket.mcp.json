@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "mcpServers": {
+    "viasocket": {
+      "type": "streamable-http",
+      "url": "https://connect.viasocket.com/mcp",
+      "description": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities."
+    }
+  }
+}
