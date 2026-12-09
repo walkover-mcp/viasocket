@@ -66,3 +66,35 @@ mcp-publisher publish
 
 ## Links
 - Website: https://viasocket.com
+
+## Using with GitHub Copilot
+
+This repository is also a GitHub Copilot plugin (Agent Plugins v1.0.0): `plugin.json`, `mcp.json` for the remote server, and a skill, [`skills/viasocket-connected-apps`](skills/viasocket-connected-apps/SKILL.md), that tells Copilot how to use the viaSocket tools and what to ask you before it acts.
+
+### Install
+In Copilot CLI:
+```bash
+copilot plugin install walkover-mcp/viasocket
+```
+or, inside an interactive session, `/plugin install walkover-mcp/viasocket`. To add only the server, without the skill:
+```bash
+copilot mcp add --transport http viasocket https://connect.viasocket.com/mcp
+```
+
+### Sign in
+There is no API key. The first time a tool needs your account, Copilot CLI opens a browser window for the viaSocket sign-in (OAuth). If `/mcp` shows the `viasocket` server as `needs-auth`, run `/mcp auth viasocket` (use the server name `/mcp` shows). The plugin stores no credentials.
+
+### First test prompt
+> Using viaSocket, search the apps for "slack" and list its actions. Read only; run nothing.
+
+### What the skill adds
+- **Research before building**: reads the viaSocket docs through `search_viasocket_docs` and `get_viasocket_api_docs` and reports the exact capability or endpoint, without signing in to anything or changing code.
+- **Run one action in a connected app**: `search_apps`, `list_app_actions`, `list_connections` and `create_connection_link`, then a written plan with every input value, a yes, one `run_app_action` call and a `get_request_status` check.
+- **Add viaSocket to a product repository without leaking keys**: a plan file first, then organization and embed project lookups, with the embed secret written only to a git-ignored server-side file.
+
+### Safety
+- Nothing is run, sent or written in one of your apps before a plan and an explicit yes; tests go to a test target.
+- Only a connection you chose is used.
+- No secret, embed secret or `script_id` is printed, logged, committed or put in client code.
+- Sign-in is OAuth in your browser; the plugin stores no credentials.
+- What each tool reads, sends and changes is listed in [`skills/viasocket-connected-apps/references/safety-and-data.md`](skills/viasocket-connected-apps/references/safety-and-data.md).
