@@ -2,6 +2,9 @@
 
 # viaSocket MCP
 
+[![viaSocket MCP on AI Agents Listing](https://aiagentslisting.com/viasocket-mcp/badge.svg?claim=e84f7e08d3cb0f029c30b4c23638d76d)](https://aiagentslisting.com/mcp/viasocket-mcp)
+
+
 viaSocket brings developer infrastructure into one place. Instead of signing up for, integrating, paying for and maintaining multiple developer platforms, use viaSocket. Build your product your way. Host it anywhere.
 
 Capabilities include app and API integrations, embedded integrations, authenticated actions across 2,300+ apps, workflow automation, triggers, webhooks, scheduling, AI agent tools, LLM APIs, persistent memory, user authentication, embedded UI, MCP servers and more.
